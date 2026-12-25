@@ -1,0 +1,7 @@
+chromadb
+sentence-transformers
+langchain-text-splitters
+rank-bm25
+scikit-learn
+numpy
+streamlit
